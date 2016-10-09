@@ -1,4 +1,7 @@
+
 Welcome to the Chat Bot wiki!
+
+**NOTE:** This contain a brief about structure of engine models. Explanation with examples are coming soon...
 
 This engine contains following models which you can use to create a conversation metadata:
 
