@@ -74,4 +74,4 @@ This engine contains following models which you can use to create a conversation
               1. an object to whom conversation has to be delivered
               2. option_id (optional) -
                   * If present method returns next dialog comes after this option and saves current state of a conversation
-                  * If not present it check for next conversation for the object and return appropiate data i.e. dialog and its options
+                  * If not present it check for next conversation for the object and return appropriate data i.e. dialog and its options
